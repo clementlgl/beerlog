@@ -86,7 +86,6 @@
 				type="file"
 				name="photoFile"
 				accept="image/*"
-				capture="environment"
 				class="sr-only"
 				onchange={onPhoto}
 			/>
