@@ -62,7 +62,7 @@
 	use:enhance={({ formData }) => {
 		submitting = true;
 		formData.delete('photoFile');
-		if (photoBlob) formData.set('photo', photoBlob, 'photo.jpg');
+		if (photoBlob) formData.set('photo', photoBlob, `photo.${photoBlob.type.split('/')[1] ?? 'jpg'}`);
 		return async ({ update }) => {
 			await update({ reset: false });
 			submitting = false;
